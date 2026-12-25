@@ -1,4 +1,4 @@
-# AI Engineering Journey
+﻿# AI Engineering Journey
 
 从 Python 模块导入开始，跟读 [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) 源码，逐步实现一个能用自然语言查询示例数据库的应用。
 
@@ -7,7 +7,7 @@
 | 阶段 | 目标 | 记录 |
 | --- | --- | --- |
 | Day 0 | 独立管理学习记录 | [仓库初始化](learning-log/day00.md) |
-| 第 1 周 | Python 模块、类与异步函数 | [Day 1 练习待完成](01-python/day01/) |
+| 第 1 周 | Python 模块、类与异步函数 | [Day 1 已完成 · 模块与包](learning-log/day01.md) |
 | 第 2–3 周 | 用 FastAPI 提供流式模型对话 | 待开始 |
 | 第 4 周 | 追踪 DB-GPT 工作流的节点依赖 | 待开始 |
 | 第 5–6 周 | 构建知识库，用相同问题对比检索效果 | 待开始 |
